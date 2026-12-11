@@ -41,6 +41,8 @@ The interface is organized like a focused editing suite: a dark neutral canvas k
 
 ## 🧭 Processing flow
 
+> **Project documentation:** See [PROJECTS_DOCUMENTATION.md](PROJECTS_DOCUMENTATION.md) for an implementation-based architecture, technology inventory, results review, and limitations.
+
 ```mermaid
 flowchart LR
     A[Upload media] --> B[Extract metadata]
