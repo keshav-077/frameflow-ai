@@ -1,0 +1,113 @@
+.upload-zone {
+  position: relative;
+  border: 2px dashed var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl) var(--space-xl);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  background: var(--glass-bg);
+  overflow: hidden;
+}
+
+.upload-zone:hover {
+  border-color: var(--accent-primary);
+  background: rgba(124, 92, 252, 0.04);
+}
+
+.upload-zone.dragging {
+  border-color: var(--accent-primary);
+  background: rgba(124, 92, 252, 0.08);
+  border-style: solid;
+  animation: glowPulse 1.5s ease-in-out infinite;
+}
+
+.upload-zone.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.upload-input {
+  display: none;
+}
+
+.upload-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  position: relative;
+  z-index: 1;
+}
+
+.upload-icon-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.upload-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-base);
+}
+
+.upload-icon-main {
+  width: 56px;
+  height: 56px;
+  background: var(--gradient-primary);
+  color: white;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 0 30px var(--accent-primary-glow);
+}
+
+.upload-icon-video {
+  background: rgba(77, 166, 255, 0.1);
+  color: var(--accent-blue);
+  border: 1px solid rgba(77, 166, 255, 0.2);
+}
+
+.upload-icon-image {
+  background: rgba(0, 212, 170, 0.1);
+  color: var(--accent-secondary);
+  border: 1px solid rgba(0, 212, 170, 0.2);
+}
+
+.upload-zone:hover .upload-icon-video,
+.upload-zone:hover .upload-icon-image {
+  transform: translateY(-2px);
+}
+
+.upload-text {
+  text-align: center;
+}
+
+.upload-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.upload-subtitle {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.upload-divider {
+  opacity: 0.3;
+}
+
+.upload-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(124, 92, 252, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}

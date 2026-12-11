@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Project
+uploads/
+*.log
+_reference_repo/
+
+# Media
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+backend/.venv/
+.env
+.vercel/
+
