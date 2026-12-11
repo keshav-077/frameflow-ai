@@ -2,11 +2,21 @@
 
 ## Table of contents
 
-- [FrameFlow AI](#frameflow-ai)
+- [46. FrameFlow AI](#46-frameflow-ai)
+  - [1. What it is](#1-what-it-is)
+  - [2. Problem it solves](#2-problem-it-solves)
+  - [3. Impact](#3-impact)
+  - [4. System design](#4-system-design)
+  - [5. Architecture (detailed, step by step)](#5-architecture-detailed-step-by-step)
+  - [6. Models used](#6-models-used)
+  - [7. Technologies used](#7-technologies-used)
+  - [8. Results](#8-results)
+  - [9. Impact of the results](#9-impact-of-the-results)
+  - [10. Gaps & unverified claims](#10-gaps--unverified-claims)
 
 ---
 
-## FrameFlow AI
+## 46. FrameFlow AI
 
 ### 1. What it is
 
